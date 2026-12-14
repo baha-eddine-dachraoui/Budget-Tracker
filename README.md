@@ -1,19 +1,14 @@
 <div align="center">
 
-<img src="docs/assets/banner.svg" alt="BD Tracker — Offline-First Multi-Currency Ledger with Stealth Privacy and Native AI MCP" width="100%" />
+<img src="docs/assets/banner.png" alt="BD Tracker — Offline-First Multi-Currency Ledger with Stealth Privacy and Native AI MCP" width="100%" />
 
 <br/>
-<br/>
 
-<img src="assets/icon.png" alt="BD Tracker Logo" width="84" height="84" />
+<img src="assets/icon.png" alt="BD Tracker Logo" width="76" height="76" />
 
-<h3>BD Tracker — Precision Personal &amp; Project Finance Vault</h3>
+### BD Tracker — AI-Ready Offline Personal & Project Finance Vault
 
-<a href="https://github.com/baha-eddine-dachraoui/Budget-Tracker">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=17&duration=3000&pause=900&color=5DD62C&center=true&vCenter=true&width=720&lines=Log+expenses+in+2+seconds%3A+%225+pizza%22+or+%225+tnd+piza+%40saving%22;PIN-guarded+Stealth+Privacy+Mode+for+safe+use+in+public;Native+AI+Agent+MCP+Bridge+%E2%80%94+Antigravity+%C2%B7+Claude+%C2%B7+Cursor;100%25+Offline+SQLite+BigInt+Ledger+%E2%80%94+Zero+Cloud+Tracking" alt="BD Tracker highlights" />
-</a>
-
-<br/>
+**100% offline SQLite BigInt finance tracker** for iOS & Android with **2-second natural-language chat, receipt OCR & voice capture**, **multi-currency (`TND` · `USD` · `EUR`)**, **PIN-guarded Stealth Privacy Mode**, and a **native AI Agent MCP Bridge** so **Antigravity, Claude, Cursor, and Windsurf** can query analytics or log expenses directly on your phone.
 
 ![iOS & Android](https://img.shields.io/badge/Platform-iOS%2018%2B%20%7C%20Android%2013%2B-5DD62C?style=flat-square&labelColor=0C0D0C)
 ![Expo React Native](https://img.shields.io/badge/Built%20With-Expo%20%C2%B7%20React%20Native%20%C2%B7%20TypeScript-5DD62C?style=flat-square&labelColor=0C0D0C)
@@ -21,8 +16,6 @@
 ![AI MCP Native](https://img.shields.io/badge/AI%20Agent-MCP%20Native%20%C2%B7%207%20Tools-84F04E?style=flat-square&labelColor=0C0D0C)
 ![Languages](https://img.shields.io/badge/Languages-EN%20%C2%B7%20FR%20%C2%B7%20AR%20(RTL)-5DD62C?style=flat-square&labelColor=0C0D0C)
 ![License](https://img.shields.io/badge/License-MIT-5DD62C?style=flat-square&labelColor=0C0D0C)
-
-<br/>
 
 [Download Builds](#-download-latest-builds-ios--android) ·
 [Screenshots](#-app-showcase) ·
