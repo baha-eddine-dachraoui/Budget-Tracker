@@ -1,0 +1,67 @@
+appId: com.siccalabs.bdtracker
+env:
+  EXPO_PUBLIC_E2E_MODE: "1"
+  EXPO_PUBLIC_OFFLINE_TEST_MODE: "1"
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "main-balance-text"
+
+# 1. Set Opening Balance (3,000.000 TND)
+- tapOn:
+    id: "home-opening-balance-btn"
+- tapOn:
+    id: "tx-form-amount-input"
+- inputText: "3000"
+- tapOn:
+    id: "tx-form-save-btn"
+- assertVisible: "3,000.000 TND"
+
+# 2. Create project @4youth with 80% warning
+- tapOn: "Projects"
+- tapOn:
+    id: "new-project-btn"
+- tapOn:
+    id: "project-name-input"
+- inputText: "4Youth"
+- tapOn:
+    id: "project-save-btn"
+- assertVisible: "@4youth"
+
+# 3. Transfer 1,000.000 TND Main -> @4youth
+- tapOn: "Ledger"
+- tapOn:
+    id: "home-transfer-btn"
+- tapOn:
+    id: "transfer-amount-input"
+- inputText: "1000"
+- tapOn:
+    id: "transfer-submit-btn"
+- assertVisible: "2,000.000 TND"
+
+# 4. Log offline chat entries (Arabizi + @project autocomplete)
+- tapOn:
+    id: "chat-capture-input"
+- inputText: "10 tnd chrit kaskrout"
+- tapOn:
+    id: "chat-send-btn"
+- assertVisible:
+    id: "post-save-chip"
+
+- tapOn:
+    id: "chat-capture-input"
+- inputText: "100 tnd clavier @4youth"
+- tapOn:
+    id: "chat-send-btn"
+
+# 5. Verify Three-Scope Analytics (Transfers & Opening Balance excluded)
+- tapOn: "Analytics"
+- tapOn:
+    id: "scope-combined"
+- assertVisible: "110.000 TND"
+
+# 6. Force-kill and relaunch verifying SQLite WAL persistence
+- stopApp
+- launchApp
+- assertVisible: "1,990.000 TND"

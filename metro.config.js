@@ -1,0 +1,10 @@
+const { getDefaultConfig } = require('expo/metro-config');
+
+/** @type {import('expo/metro-config').MetroConfig} */
+const config = getDefaultConfig(__dirname);
+
+if (!config.resolver.sourceExts.includes('sql')) {
+  config.resolver.sourceExts.push('sql');
+}
+
+module.exports = config;

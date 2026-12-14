@@ -1,0 +1,7 @@
+{
+  "NSCameraUsageDescription": "BD Tracker utilise la caméra pour photographier vos factures et les analyser hors ligne.",
+  "NSPhotoLibraryUsageDescription": "BD Tracker accède à vos photos pour importer vos factures et les analyser hors ligne.",
+  "NSMicrophoneUsageDescription": "BD Tracker utilise le microphone pour saisir des transactions vocales hors ligne.",
+  "NSSpeechRecognitionUsageDescription": "BD Tracker utilise la reconnaissance vocale sur l'appareil pour vos transactions hors ligne.",
+  "NSLocalNetworkUsageDescription": "BD Tracker se connecte à votre pont MCP local sur votre réseau Wi-Fi lorsque vous activez l'agent IA."
+}

@@ -1,0 +1,7 @@
+{
+  "NSCameraUsageDescription": "BD Tracker uses the camera to capture paper receipts (factures) for offline OCR extraction.",
+  "NSPhotoLibraryUsageDescription": "BD Tracker accesses your photo library to import receipt photos for offline OCR.",
+  "NSMicrophoneUsageDescription": "BD Tracker uses the microphone for offline English voice transaction entry.",
+  "NSSpeechRecognitionUsageDescription": "BD Tracker uses on-device speech recognition for offline voice transaction entry.",
+  "NSLocalNetworkUsageDescription": "BD Tracker connects to your local MCP AI bridge on your Wi-Fi network when you enable AI Agent integration."
+}

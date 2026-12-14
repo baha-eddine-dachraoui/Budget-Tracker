@@ -1,0 +1,80 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BD Tracker — Offline-First Personal & Project Ledger with Native AI MCP">
+  <defs>
+    <radialGradient id="auraRight" cx="84%" cy="24%" r="58%">
+      <stop offset="0%" stop-color="#5DD62C" stop-opacity="0.22" />
+      <stop offset="48%" stop-color="#337418" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0C0D0C" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="auraLeft" cx="16%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#5DD62C" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0C0D0C" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5DD62C" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#84F04E" stop-opacity="0.38" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="286" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5DD62C" />
+      <stop offset="65%" stop-color="#84F04E" />
+      <stop offset="100%" stop-color="#5DD62C" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Obsidian Vault Base -->
+  <rect x="1" y="1" width="1198" height="318" rx="26" fill="#0C0D0C" stroke="url(#borderGrad)" stroke-width="1.5" />
+  <rect x="2" y="2" width="1196" height="316" rx="25" fill="url(#grid)" />
+  <rect x="2" y="2" width="1196" height="316" rx="25" fill="url(#auraRight)" />
+  <rect x="2" y="2" width="1196" height="316" rx="25" fill="url(#auraLeft)" />
+
+  <!-- Subtle Corner Brackets -->
+  <path d="M 28 52 L 28 28 L 52 28" stroke="#5DD62C" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round" />
+  <path d="M 1172 52 L 1172 28 L 1148 28" stroke="#5DD62C" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round" />
+  <path d="M 28 268 L 28 292 L 52 292" stroke="#5DD62C" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round" />
+  <path d="M 1172 268 L 1172 292 L 1148 292" stroke="#5DD62C" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round" />
+
+  <!-- BD Tracker Emblem (Matches assets/icon.png) -->
+  <g transform="translate(88, 76)">
+    <rect x="0" y="0" width="168" height="168" rx="38" fill="#141714" stroke="#5DD62C" stroke-opacity="0.35" stroke-width="1.5" />
+    <circle cx="84" cy="84" r="59" fill="none" stroke="#337418" stroke-width="14" />
+    <!-- Geometric B / 13 Monogram -->
+    <rect x="52" y="51" width="18" height="66" rx="2.5" fill="#5DD62C" />
+    <path d="M 79 51 H 112 V 68 H 95 V 76 H 112 V 92 H 95 V 100 H 112 V 117 H 79 V 51 Z" fill="#5DD62C" />
+  </g>
+
+  <!-- Brand Title & Copy -->
+  <g transform="translate(292, 82)">
+    <!-- Eyebrow Pill -->
+    <rect x="0" y="0" width="242" height="28" rx="14" fill="#5DD62C" fill-opacity="0.13" stroke="#5DD62C" stroke-opacity="0.38" stroke-width="1" />
+    <circle cx="16" cy="14" r="4" fill="#5DD62C" />
+    <text x="29" y="18.5" fill="#84F04E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6">OPEN-SOURCE VAULT LEDGER</text>
+
+    <!-- Main Heading -->
+    <text x="0" y="84" fill="#F8F9F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.4">BD Tracker</text>
+    <rect x="0" y="98" width="380" height="2.5" rx="1.25" fill="url(#accentLine)" />
+
+    <!-- Subtitle -->
+    <text x="0" y="130" fill="#A8ADA6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500">Offline-First Multi-Currency Finance · Stealth Privacy Mode · Native AI Agent (MCP)</text>
+
+    <!-- Capability Pills -->
+    <g transform="translate(0, 152)">
+      <rect x="0" y="0" width="144" height="32" rx="16" fill="#1A1C19" stroke="#FFFFFF" stroke-opacity="0.12" />
+      <text x="72" y="20.5" text-anchor="middle" fill="#F8F9F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">TND · USD · EUR</text>
+
+      <rect x="156" y="0" width="166" height="32" rx="16" fill="#1A1C19" stroke="#5DD62C" stroke-opacity="0.35" />
+      <text x="239" y="20.5" text-anchor="middle" fill="#84F04E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">AI MCP · 7 Tools</text>
+
+      <rect x="334" y="0" width="154" height="32" rx="16" fill="#1A1C19" stroke="#FFFFFF" stroke-opacity="0.12" />
+      <text x="411" y="20.5" text-anchor="middle" fill="#F8F9F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Stealth Privacy</text>
+
+      <rect x="500" y="0" width="136" height="32" rx="16" fill="#1A1C19" stroke="#FFFFFF" stroke-opacity="0.12" />
+      <text x="568" y="20.5" text-anchor="middle" fill="#F8F9F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">EN · FR · AR</text>
+
+      <rect x="648" y="0" width="162" height="32" rx="16" fill="#1A1C19" stroke="#FFFFFF" stroke-opacity="0.12" />
+      <text x="729" y="20.5" text-anchor="middle" fill="#F8F9F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">BigInt · 0 Drift</text>
+    </g>
+  </g>
+</svg>

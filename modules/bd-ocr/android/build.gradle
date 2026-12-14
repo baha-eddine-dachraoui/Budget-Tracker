@@ -1,0 +1,36 @@
+apply plugin: 'com.android.library'
+apply plugin: 'org.jetbrains.kotlin.android'
+
+group = 'com.siccalabs.bdocr'
+version = '1.0.0'
+
+android {
+  namespace "com.siccalabs.bdocr"
+  compileSdk safeExtGet("compileSdkVersion", 35)
+
+  defaultConfig {
+    minSdk safeExtGet("minSdkVersion", 33)
+    targetSdk safeExtGet("targetSdkVersion", 35)
+  }
+
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_17
+    targetCompatibility JavaVersion.VERSION_17
+  }
+
+  kotlinOptions {
+    jvmTarget = "17"
+  }
+}
+
+dependencies {
+  implementation project(':expo-modules-core')
+  // Bundled offline Latin text recognition (never play-services-mlkit-*)
+  implementation 'com.google.mlkit:text-recognition:16.0.1'
+  implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.21.0'
+  implementation 'androidx.exifinterface:exifinterface:1.3.7'
+}
+
+def safeExtGet(prop, fallback) {
+  rootProject.ext.has(prop) ? rootProject.ext.get(prop) : fallback
+}

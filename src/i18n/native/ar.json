@@ -1,0 +1,7 @@
+{
+  "NSCameraUsageDescription": "يستخدم BD Tracker الكاميرا لتصوير الفواتير واستخراج بياناتها دون اتصال بالإنترنت.",
+  "NSPhotoLibraryUsageDescription": "يصل BD Tracker إلى مكتبة الصور لاستيراد صور الفواتير وتحليلها دون اتصال.",
+  "NSMicrophoneUsageDescription": "يستخدم BD Tracker الميكروفون لتسجيل المعاملات صوتيًا دون اتصال بالإنترنت.",
+  "NSSpeechRecognitionUsageDescription": "يستخدم BD Tracker التعرف على الكلام على الجهاز لتسجيل المعاملات دون اتصال.",
+  "NSLocalNetworkUsageDescription": "يتصل BD Tracker بجسر MCP المحلي على شبكة Wi-Fi عند تفعيل ربط وكيل الذكاء الاصطناعي."
+}

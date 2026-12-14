@@ -1,0 +1,20 @@
+appId: com.siccalabs.bdtracker
+---
+- launchApp
+- tapOn: "Settings"
+
+# Switch English -> French (immediate update, no reload)
+- tapOn:
+    id: "lang-btn-fr"
+- assertVisible: "Réglages"
+- assertVisible: "Registre"
+
+# Switch French -> Arabic (RTL reload confirmation)
+- tapOn:
+    id: "lang-btn-ar"
+- assertVisible: "Redémarrage requis"
+- tapOn: "Recharger"
+- assertVisible: "الإعدادات"
+- tapOn: "السجل"
+- assertVisible:
+    id: "main-balance-text"
