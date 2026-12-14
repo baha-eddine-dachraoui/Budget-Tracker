@@ -51,7 +51,7 @@ Grab the latest pre-built standalone release binaries directly from this reposit
 
 | Platform | Package | Installation |
 |---|---|---|
-| **Android** (13+ / API 33+) | [**Download `BDTracker-Android-Release.apk`**](releases/BDTracker-Android-Release.apk) | Transfer `.apk` to your Android device and install directly (enable *Install unknown apps*). |
+| **Android** (13+ / API 33+, `arm64-v8a`) | [**Download `BDTracker-Android-Release.apk`**](releases/BDTracker-Android-Release.apk) | Transfer `.apk` to your 64-bit Android device and install directly (enable *Install unknown apps*). |
 | **iOS** (18.0+) | [**Download `BDTracker-iOS-Release.ipa`**](releases/BDTracker-iOS-Release.ipa) | Sideload with AltStore / SideStore / Sideloadly, or build & sign with Xcode from source. |
 
 </div>
